@@ -117,7 +117,7 @@ const roles = [
     'Security Tester',
     'Web & API Pentester',
     'Android App Security Analyst',
-    'Web Development'
+    'Web Developer'
 ];
 let roleIndex = 0;
 const roleEl = document.getElementById('role-text');
