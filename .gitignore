@@ -1,0 +1,7 @@
+# Local documents and generators — keep out of public GitHub repository
+*.pdf
+*.docx
+*.txt
+generate_pdf.py
+.DS_Store
+Thumbs.db

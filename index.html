@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Hirenkumar Thakor | Security Tester &amp; Cybersecurity Portfolio</title>
+    <meta name="description" content="Yash Hirenkumar Thakor — Security Tester specializing in Web, API, Network, and Android Application Security (OWASP Top 10, OWASP MASVS), VAPT automation, and AI Security.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Three.js Background & Subtle Grid -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="cyber-grid-overlay" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- NAV -->
+    <header>
+        <nav id="navbar" aria-label="Primary navigation">
+            <div class="nav-inner">
+                <a href="#home" class="nav-brand" aria-label="Yash Thakor Home">
+                    <img src="logo.png" alt="YT Logo" class="nav-logo">
+                    <span class="nav-brand-tag">yash.sec</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link contact-nav-btn">Contact Me</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ════ HERO ════ -->
+        <section id="home" class="hero-section">
+            <div class="hero-inner">
+                <div class="hero-text" data-aos="fade-right">
+                    <div class="hero-status-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Security Tester @ Pips Forex Technology</span>
+                        <span class="pill-sep" aria-hidden="true">&middot;</span>
+                        <span>Surat, Gujarat</span>
+                    </div>
+
+                    <h1 class="hero-name">Yash Hirenkumar Thakor</h1>
+
+                    <div class="hero-roles" aria-live="polite">
+                        <span class="role-prefix" aria-hidden="true">&gt;_</span>
+                        <span class="role-text" id="role-text">Security Tester</span>
+                        <span class="cursor-blink" aria-hidden="true">|</span>
+                    </div>
+
+                    <p class="hero-desc">
+                        B.E. Information Technology graduate (2026) specializing in Web, API, Network, and Android application security testing — mapping OWASP Top 10 &amp; MASVS attack surfaces, automating VAPT workflows, and building AI-driven defense tools.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i> Contact Me
+                        </a>
+                        <a href="#projects" class="btn btn-ghost">
+                            <i class="fas fa-code-branch" aria-hidden="true"></i> View Projects
+                        </a>
+                        <a href="#experience" class="btn btn-resume">
+                            <i class="fas fa-briefcase" aria-hidden="true"></i> Experience
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics" aria-label="Career highlights">
+                        <div class="metric-item">
+                            <span class="metric-val">4</span>
+                            <span class="metric-label">Security &amp; AI Roles</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-val">8-Phase</span>
+                            <span class="metric-label">XSS Framework</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-val">5</span>
+                            <span class="metric-label">Certifications</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-val">8.30</span>
+                            <span class="metric-label">B.E. IT CGPA</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://tryhackme.com/p/thakoryash695" target="_blank" rel="noopener noreferrer" class="social-pill social-thm" aria-label="TryHackMe Profile thakoryash695">
+                            <i class="fas fa-user-secret" aria-hidden="true"></i>
+                            <span>TryHackMe</span>
+                        </a>
+                        <a href="https://github.com/yashIT16" target="_blank" rel="noopener noreferrer" class="social-pill" title="GitHub" aria-label="GitHub Profile">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/yash-thakor-689983361" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn" aria-label="LinkedIn Profile">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.credly.com/users/yash-thakor.39b867d5" target="_blank" rel="noopener noreferrer" class="social-pill" title="Credly Badges" aria-label="Credly Certifications">
+                            <i class="fas fa-certificate" aria-hidden="true"></i>
+                        </a>
+                        <a href="mailto:thakoryash695@gmail.com" class="social-pill" title="Email Yash" aria-label="Send Email">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-photo-wrap" data-aos="fade-left">
+                    <div class="photo-ring">
+                        <div class="photo-glow" aria-hidden="true"></div>
+                        <img src="Gemini_Generated_Image_h1ruxjh1ruxjh1ru.png" alt="Portrait of Yash Hirenkumar Thakor" class="hero-photo">
+                    </div>
+                    <div class="floating-badge badge-1" data-tilt data-tilt-max="12">
+                        <i class="fas fa-shield-halved" aria-hidden="true"></i> OWASP Top 10 &amp; MASVS
+                    </div>
+                    <div class="floating-badge badge-2" data-tilt data-tilt-max="12">
+                        <i class="fab fa-android" aria-hidden="true"></i> MobSF &middot; Frida
+                    </div>
+                    <div class="floating-badge badge-3" data-tilt data-tilt-max="12">
+                        <i class="fas fa-terminal" aria-hidden="true"></i> VAPT &amp; AI Sec
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+                <div class="scroll-wheel"></div>
+                <span>Scroll</span>
+            </a>
+        </section>
+
+        <!-- ════ ABOUT & EDUCATION ════ -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-badge" data-aos="fade-up">Profile</div>
+                <h2 class="section-title" data-aos="fade-up">About &amp; Background</h2>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card" data-aos="fade-right">
+                        <div class="card-header-bar">
+                            <span class="mono-tag"><i class="fas fa-crosshairs" aria-hidden="true"></i> PROFESSIONAL SUMMARY</span>
+                        </div>
+                        <p>
+                            I'm a <strong>B.E. Information Technology graduate (2026)</strong> specializing in cybersecurity, currently working as a <strong>Security Tester</strong> with hands-on experience across <strong>web, API, network, and Android application security testing</strong>.
+                        </p>
+                        <p>
+                            Proficient in <strong>Burp Suite, OWASP ZAP, Nmap, and MobSF</strong>, with foundational exposure to <strong>AI security</strong> (OWASP LLM Top 10 awareness and AI-based phishing detection). I identify <strong>OWASP Top 10</strong> and <strong>OWASP MASVS</strong> vulnerabilities, map attack surfaces, and deliver actionable VAPT reports with severity ratings, PoCs, and remediation guidance directly alongside engineering teams.
+                        </p>
+
+                        <div class="focus-pillars">
+                            <div class="pillar-item">
+                                <i class="fas fa-globe" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Web &amp; API Testing</h4>
+                                    <p>Auth, session handling, input validation &amp; manual false-positive triage.</p>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <i class="fab fa-android" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Android APK Security</h4>
+                                    <p>Static analysis via MobSF, JADX, Apktool &amp; dynamic instrumentation with Frida.</p>
+                                </div>
+                            </div>
+                            <div class="pillar-item">
+                                <i class="fas fa-satellite-dish" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Threat Intel &amp; AI Sec</h4>
+                                    <p>IOC analysis via VirusTotal &amp; AbuseIPDB; OWASP LLM Top 10 &amp; phishing defense.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-side" data-aos="fade-left">
+                        <!-- Operator Terminal Card -->
+                        <div class="terminal-card glass-card">
+                            <div class="terminal-top">
+                                <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                <span class="term-title">operator@kali: ~/profile</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="term-line"><span class="term-key">name</span><span class="term-val">Yash Hirenkumar Thakor</span></div>
+                                <div class="term-line"><span class="term-key">role</span><span class="term-val highlight">Security Tester</span></div>
+                                <div class="term-line"><span class="term-key">location</span><span class="term-val">Surat, Gujarat, IN</span></div>
+                                <div class="term-line"><span class="term-key">focus</span><span class="term-val">Web &middot; API &middot; Android &middot; AI Sec</span></div>
+                                <div class="term-line">
+                                    <span class="term-key">tryhackme</span>
+                                    <a href="https://tryhackme.com/p/thakoryash695" target="_blank" rel="noopener noreferrer" class="term-link">
+                                        tryhackme.com/p/thakoryash695 <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Education Card -->
+                        <div class="edu-card glass-card">
+                            <div class="edu-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                            <div class="edu-body">
+                                <span class="edu-label">2022 – 2026</span>
+                                <h4>B.E. in Information Technology</h4>
+                                <p>S.N. Patel Institute of Technology, GTU</p>
+                                <p class="edu-score">CGPA: <strong>8.30 / 10</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════ EXPERIENCE ════ -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-badge" data-aos="fade-up">Career</div>
+                <h2 class="section-title" data-aos="fade-up">Professional Experience</h2>
+
+                <div class="timeline">
+                    <!-- Role 1 -->
+                    <article class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot active-dot" aria-hidden="true"></div>
+                        <div class="exp-card glass-card exp-featured">
+                            <div class="exp-meta">
+                                <div>
+                                    <span class="exp-badge-live">Current Role</span>
+                                    <h3>Security Tester</h3>
+                                    <p class="exp-company"><i class="fas fa-building" aria-hidden="true"></i> Pips Forex Technology</p>
+                                </div>
+                                <span class="exp-tag">Oct 2026 – Present</span>
+                            </div>
+                            <ul class="exp-list">
+                                <li>Perform security testing on web and Android applications, covering authentication, session handling, and input validation mapped to <strong>OWASP Top 10</strong> and <strong>OWASP MASVS</strong>.</li>
+                                <li>Conduct static analysis of Android APKs using <strong>MobSF, JADX, and Apktool</strong>, and dynamic analysis with <strong>Frida</strong> to inspect runtime behavior.</li>
+                                <li>Run automated scans with <strong>OWASP ZAP, Nikto, and Nuclei</strong>, then manually verify findings to eliminate false positives.</li>
+                                <li>Use <strong>VirusTotal</strong> and <strong>AbuseIPDB</strong> to analyze files, URLs, and IP addresses for malicious indicators.</li>
+                                <li>Document vulnerabilities with severity ratings, proof of concept (PoC), and remediation steps for the development team.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Role 2 -->
+                    <article class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="exp-card glass-card">
+                            <div class="exp-meta">
+                                <div>
+                                    <h3>Cyber Security &amp; Ethical Hacking Intern</h3>
+                                    <p class="exp-company"><i class="fas fa-building" aria-hidden="true"></i> Cryptonic Area</p>
+                                </div>
+                                <span class="exp-tag">Jul 2026 – Aug 2026</span>
+                            </div>
+                            <ul class="exp-list">
+                                <li>Executed hands-on vulnerability assessments and ethical hacking exercises across target applications and network systems.</li>
+                                <li>Identified system vulnerabilities, mapped attack surfaces, and analyzed common exploit vectors using industry-standard tools.</li>
+                                <li>Documented findings, exploitation steps, and remediation strategies to reinforce system defenses.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Role 3 -->
+                    <article class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="exp-card glass-card">
+                            <div class="exp-meta">
+                                <div>
+                                    <h3>Cyber Security Intern</h3>
+                                    <p class="exp-company"><i class="fas fa-building" aria-hidden="true"></i> Jemistry Info Solutions LLP</p>
+                                </div>
+                                <span class="exp-tag">Jan 2026 – Jul 2026</span>
+                            </div>
+                            <ul class="exp-list">
+                                <li>Conducted vulnerability assessments and penetration tests on client websites, identifying and mitigating critical security flaws.</li>
+                                <li>Analyzed web and network infrastructure using <strong>Nmap</strong> and <strong>Burp Suite</strong> to uncover misconfigurations, input validation issues, and OWASP Top 10 vulnerabilities.</li>
+                                <li>Collaborated directly with software engineering teams to understand web development lifecycles and integrate secure coding practices into active builds.</li>
+                                <li>Investigated an online recruitment scam, traced its application flow, and published a cybersecurity awareness report.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Role 4 -->
+                    <article class="timeline-item" data-aos="fade-up">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="exp-card glass-card">
+                            <div class="exp-meta">
+                                <div>
+                                    <h3>Artificial Intelligence Intern</h3>
+                                    <p class="exp-company"><i class="fas fa-building" aria-hidden="true"></i> CSRBOX Foundation, Remote</p>
+                                </div>
+                                <span class="exp-tag">Jun 2025</span>
+                            </div>
+                            <ul class="exp-list">
+                                <li>Used AI tools to address real-world CSR challenges and built an autonomous AI agent.</li>
+                                <li>Documented AI workflows and supported model testing and performance evaluation.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════ CORE SKILLS ════ -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-badge" data-aos="fade-up">Arsenal</div>
+                <div class="skills-header" data-aos="fade-up">
+                    <div>
+                        <h2 class="section-title">Core Skills &amp; Tooling</h2>
+                        <p class="section-subtitle">Offensive testing tools, mobile security instrumentation, threat intelligence, and secure development stack.</p>
+                    </div>
+                    <div class="skill-filters" role="tablist" aria-label="Filter skill categories">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="security">Security</button>
+                        <button type="button" class="filter-btn" data-filter="tools">Tools &amp; Mobile</button>
+                        <button type="button" class="filter-btn" data-filter="dev">Infra &amp; Code</button>
+                    </div>
+                </div>
+
+                <div class="skills-grid" data-aos="fade-up">
+                    <div class="skill-group glass-card" data-category="security">
+                        <div class="sg-head">
+                            <span class="sg-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
+                            <h3>Cybersecurity Domains</h3>
+                        </div>
+                        <div class="sg-tags">
+                            <span>VAPT</span><span>Penetration Testing</span><span>Web Application Security</span>
+                            <span>API Security</span><span>Mobile App Security (Android)</span><span>Network Security</span>
+                            <span>OSINT</span><span>Threat Analysis</span><span>OWASP Top 10</span>
+                            <span>OWASP MASVS</span><span>AI Security (OWASP LLM Top 10)</span><span>Phishing Detection</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass-card" data-category="tools">
+                        <div class="sg-head">
+                            <span class="sg-icon"><i class="fas fa-spider" aria-hidden="true"></i></span>
+                            <h3>Web &amp; Network Tools</h3>
+                        </div>
+                        <div class="sg-tags">
+                            <span>Burp Suite</span><span>OWASP ZAP</span><span>Nmap</span><span>Nikto</span>
+                            <span>Nuclei</span><span>Metasploit</span><span>SQLMap</span><span>ffuf</span>
+                            <span>Gobuster</span><span>Wireshark</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass-card" data-category="tools">
+                        <div class="sg-head">
+                            <span class="sg-icon"><i class="fab fa-android" aria-hidden="true"></i></span>
+                            <h3>Mobile Security Tools</h3>
+                        </div>
+                        <div class="sg-tags">
+                            <span>MobSF</span><span>JADX</span><span>Apktool</span><span>Frida</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass-card" data-category="security">
+                        <div class="sg-head">
+                            <span class="sg-icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span>
+                            <h3>Threat Intel &amp; Monitoring</h3>
+                        </div>
+                        <div class="sg-tags">
+                            <span>VirusTotal</span><span>AbuseIPDB</span><span>Splunk</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass-card" data-category="dev">
+                        <div class="sg-head">
+                            <span class="sg-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+                            <h3>Infrastructure &amp; DevOps</h3>
+                        </div>
+                        <div class="sg-tags">
+                            <span>AWS</span><span>Docker</span><span>Linux (Kali)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group glass-card" data-category="dev">
+                        <div class="sg-head">
+                            <span class="sg-icon"><i class="fas fa-code" aria-hidden="true"></i></span>
+                            <h3>Programming &amp; Scripting</h3>
+                        </div>
+                        <div class="sg-tags">
+                            <span>Python</span><span>JavaScript</span><span>PHP</span><span>Java</span>
+                            <span>C</span><span>SQL</span><span>HTML</span><span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Practical Platforms -->
+                <div class="platforms-wrap" data-aos="fade-up">
+                    <div class="platforms-head">
+                        <h3>Practical Platforms &amp; Labs</h3>
+                        <p>Active hands-on training, CTF labs, and vulnerability disclosure ecosystems.</p>
+                    </div>
+                    <div class="platforms-grid">
+                        <a href="https://tryhackme.com/p/thakoryash695" target="_blank" rel="noopener noreferrer" class="platform-pill platform-featured glass-card">
+                            <span class="plat-icon thm-icon"><i class="fas fa-user-secret" aria-hidden="true"></i></span>
+                            <span class="plat-info">
+                                <strong>TryHackMe</strong>
+                                <small>tryhackme.com/p/thakoryash695</small>
+                            </span>
+                            <i class="fas fa-arrow-up-right-from-square plat-arrow" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.hackthebox.com" target="_blank" rel="noopener noreferrer" class="platform-pill glass-card">
+                            <span class="plat-icon"><i class="fas fa-cube" aria-hidden="true"></i></span>
+                            <span class="plat-info"><strong>Hack The Box</strong><small>Labs &amp; Machines</small></span>
+                        </a>
+                        <a href="https://portswigger.net/web-security" target="_blank" rel="noopener noreferrer" class="platform-pill glass-card">
+                            <span class="plat-icon"><i class="fas fa-spider" aria-hidden="true"></i></span>
+                            <span class="plat-info"><strong>PortSwigger Academy</strong><small>Web Security Labs</small></span>
+                        </a>
+                        <a href="https://bugcrowd.com" target="_blank" rel="noopener noreferrer" class="platform-pill glass-card">
+                            <span class="plat-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
+                            <span class="plat-info"><strong>Bugcrowd</strong><small>Crowdsourced Security</small></span>
+                        </a>
+                        <a href="https://hackerone.com" target="_blank" rel="noopener noreferrer" class="platform-pill glass-card">
+                            <span class="plat-icon"><i class="fas fa-bug" aria-hidden="true"></i></span>
+                            <span class="plat-info"><strong>HackerOne</strong><small>Bug Bounty Platform</small></span>
+                        </a>
+                        <a href="https://github.com/yashIT16" target="_blank" rel="noopener noreferrer" class="platform-pill glass-card">
+                            <span class="plat-icon"><i class="fab fa-github" aria-hidden="true"></i></span>
+                            <span class="plat-info"><strong>GitHub</strong><small>github.com/yashIT16</small></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════ PROJECTS ════ -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-badge" data-aos="fade-up">Builds</div>
+                <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card" data-aos="fade-up" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.08">
+                        <div class="project-thumb">
+                            <img src="xss_scanner.png" alt="YASH XSS Scanner interface preview">
+                            <span class="project-kind">Offensive Security Tool</span>
+                            <div class="project-overlay">
+                                <a href="https://github.com/yashIT16/yash-xss-framework" target="_blank" rel="noopener noreferrer" class="overlay-btn">
+                                    <i class="fab fa-github" aria-hidden="true"></i> View Repository
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>YASH XSS Scanner</h3>
+                            <ul class="project-bullets">
+                                <li>Architected an automated 8-phase XSS vulnerability detection tool using Python.</li>
+                                <li>Integrated <code>subfinder</code>, <code>httpx</code>, and <code>gau</code> for deep reconnaissance and surface mapping.</li>
+                                <li>Implemented payload injection, WAF evasion logic, and filter bypass techniques with automated HTML, JSON, and CSV reporting.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <div class="project-tags"><span>Python</span><span>WAF Evasion</span><span>Recon</span><span>XSS</span></div>
+                                <a href="https://github.com/yashIT16/yash-xss-framework" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="YASH XSS Scanner on GitHub">
+                                    GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.08">
+                        <div class="project-thumb">
+                            <img src="safelink_ai.png" alt="SafeLink AI Chrome Extension preview">
+                            <span class="project-kind">AI Security Extension</span>
+                            <div class="project-overlay">
+                                <a href="https://github.com/yashIT16/SafeLink-ai" target="_blank" rel="noopener noreferrer" class="overlay-btn">
+                                    <i class="fab fa-github" aria-hidden="true"></i> View Repository
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>SafeLink AI &mdash; Phishing Detection</h3>
+                            <ul class="project-bullets">
+                                <li>Built a Chrome Extension using Artificial Intelligence to warn users instantly about scam and phishing websites.</li>
+                                <li>Created backend servers (Node.js &amp; Python) to securely inspect URLs in real time during browsing.</li>
+                                <li>Combined custom AI threat detection with Google's security databases for high-accuracy warnings.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <div class="project-tags"><span>Chrome Ext</span><span>Node.js</span><span>Python</span><span>AI Security</span></div>
+                                <a href="https://github.com/yashIT16/SafeLink-ai" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="SafeLink AI on GitHub">
+                                    GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.08">
+                        <div class="project-thumb">
+                            <img src="crm_system.png" alt="CRM Management System preview">
+                            <span class="project-kind">Secure Full-Stack App</span>
+                            <div class="project-overlay">
+                                <a href="https://github.com/yashIT16/crm" target="_blank" rel="noopener noreferrer" class="overlay-btn">
+                                    <i class="fab fa-github" aria-hidden="true"></i> View Repository
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>CRM Management System</h3>
+                            <ul class="project-bullets">
+                                <li>Developed a full-stack web application using PHP, HTML, CSS, and JavaScript.</li>
+                                <li>Implemented secure coding practices to prevent common web vulnerabilities and protect user workflows.</li>
+                            </ul>
+                            <div class="project-footer">
+                                <div class="project-tags"><span>PHP</span><span>JavaScript</span><span>HTML/CSS</span><span>Secure Coding</span></div>
+                                <a href="https://github.com/yashIT16/crm" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="CRM Management System on GitHub">
+                                    GitHub <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════ CERTIFICATIONS ════ -->
+        <section id="certifications" class="section">
+            <div class="container">
+                <div class="section-badge" data-aos="fade-up">Credentials</div>
+                <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+
+                <div class="cert-grid">
+                    <div class="cert-card glass-card" data-aos="fade-up" data-tilt data-tilt-max="8" data-tilt-glare="true" data-tilt-max-glare="0.12">
+                        <div class="cert-glow" aria-hidden="true"></div>
+                        <div class="cert-icon-wrap"><i class="fas fa-user-secret" aria-hidden="true"></i></div>
+                        <h4>Ethical Hacker</h4>
+                        <p>Cisco Networking Academy</p>
+                        <a href="https://www.credly.com/users/yash-thakor.39b867d5" target="_blank" rel="noopener noreferrer" class="cert-verify">
+                            Verify on Credly <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="80" data-tilt data-tilt-max="8" data-tilt-glare="true" data-tilt-max-glare="0.12">
+                        <div class="cert-glow" aria-hidden="true"></div>
+                        <div class="cert-icon-wrap"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+                        <h4>Introduction to Cybersecurity</h4>
+                        <p>Cisco Networking Academy</p>
+                        <a href="https://www.credly.com/users/yash-thakor.39b867d5" target="_blank" rel="noopener noreferrer" class="cert-verify">
+                            Verify on Credly <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="160" data-tilt data-tilt-max="8" data-tilt-glare="true" data-tilt-max-glare="0.12">
+                        <div class="cert-glow" aria-hidden="true"></div>
+                        <div class="cert-icon-wrap"><i class="fas fa-network-wired" aria-hidden="true"></i></div>
+                        <h4>Computer Networking Basics</h4>
+                        <p>Cisco Networking Academy</p>
+                        <a href="https://www.credly.com/users/yash-thakor.39b867d5" target="_blank" rel="noopener noreferrer" class="cert-verify">
+                            Verify on Credly <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="240" data-tilt data-tilt-max="8" data-tilt-glare="true" data-tilt-max-glare="0.12">
+                        <div class="cert-glow" aria-hidden="true"></div>
+                        <div class="cert-icon-wrap"><i class="fas fa-brain" aria-hidden="true"></i></div>
+                        <h4>AI Agent Architect</h4>
+                        <p>IBM Skills Build</p>
+                        <a href="https://www.credly.com/users/yash-thakor.39b867d5" target="_blank" rel="noopener noreferrer" class="cert-verify">
+                            Verify on Credly <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="320" data-tilt data-tilt-max="8" data-tilt-glare="true" data-tilt-max-glare="0.12">
+                        <div class="cert-glow" aria-hidden="true"></div>
+                        <div class="cert-icon-wrap"><i class="fas fa-seedling" aria-hidden="true"></i></div>
+                        <h4>Green Skills &amp; Artificial Intelligence</h4>
+                        <p>Edunet Foundation, AICTE &amp; Shell</p>
+                        <span class="cert-tag-static"><i class="fas fa-award" aria-hidden="true"></i> Advanced Course</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════ CONTACT ════ -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-badge" data-aos="fade-up">Contact</div>
+                <h2 class="section-title" data-aos="fade-up">Let's Connect</h2>
+
+                <div class="contact-wrapper" data-aos="fade-up">
+                    <div class="contact-card glass-card">
+                        <div class="contact-left">
+                            <h3>Open to cybersecurity opportunities, VAPT engagements &amp; security collaborations.</h3>
+                            <p>Based in <strong>Surat, Gujarat</strong>. Reach out directly for web, API, or Android security testing, tooling collaborations, or full-time roles.</p>
+
+                            <div class="contact-links">
+                                <div class="contact-link-row">
+                                    <a href="mailto:thakoryash695@gmail.com" class="contact-link">
+                                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                                        <span>thakoryash695@gmail.com</span>
+                                    </a>
+                                    <button type="button" class="copy-btn" data-copy="thakoryash695@gmail.com" aria-label="Copy email address">
+                                        <i class="fas fa-copy" aria-hidden="true"></i>
+                                        <span>Copy</span>
+                                    </button>
+                                </div>
+                                <a href="tel:+917984396243" class="contact-link">
+                                    <i class="fas fa-phone" aria-hidden="true"></i>
+                                    <span>+91 7984396243</span>
+                                </a>
+                                <a href="https://linkedin.com/in/yash-thakor-689983361" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                    <span>linkedin.com/in/yash-thakor-689983361</span>
+                                </a>
+                                <a href="https://tryhackme.com/p/thakoryash695" target="_blank" rel="noopener noreferrer" class="contact-link contact-thm">
+                                    <i class="fas fa-user-secret" aria-hidden="true"></i>
+                                    <span>tryhackme.com/p/thakoryash695</span>
+                                </a>
+                            </div>
+
+                            <div class="contact-socials">
+                                <a href="https://github.com/yashIT16" target="_blank" rel="noopener noreferrer" class="social-pill" title="GitHub" aria-label="GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://linkedin.com/in/yash-thakor-689983361" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://tryhackme.com/p/thakoryash695" target="_blank" rel="noopener noreferrer" class="social-pill social-thm-icon" title="TryHackMe" aria-label="TryHackMe">
+                                    <i class="fas fa-user-secret" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://www.credly.com/users/yash-thakor.39b867d5" target="_blank" rel="noopener noreferrer" class="social-pill" title="Credly" aria-label="Credly">
+                                    <i class="fas fa-certificate" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-side">
+                            <div class="contact-avatar">
+                                <img src="Gemini_Generated_Image_h1ruxjh1ruxjh1ru.png" alt="Yash Hirenkumar Thakor">
+                            </div>
+                            <a href="https://tryhackme.com/p/thakoryash695" target="_blank" rel="noopener noreferrer" class="btn btn-primary contact-resume-btn">
+                                <i class="fas fa-user-secret" aria-hidden="true"></i> TryHackMe Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 <strong>Yash Hirenkumar Thakor</strong> &middot; Security Tester &middot; Surat, Gujarat</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
