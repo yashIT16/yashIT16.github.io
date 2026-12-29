@@ -13,6 +13,10 @@
 </head>
 <body>
 
+    <!-- Scroll Progress & Toast -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <!-- Three.js Background & Subtle Grid -->
     <canvas id="bg-canvas" aria-hidden="true"></canvas>
     <div class="cyber-grid-overlay" aria-hidden="true"></div>
@@ -65,7 +69,7 @@
                     </div>
 
                     <p class="hero-desc">
-                        B.E. Information Technology graduate (2026) specializing in Web, API, Network, and Android application security testing — mapping OWASP Top 10 &amp; MASVS attack surfaces, automating VAPT workflows, and building AI-driven defense tools.
+                        B.E. Information Technology graduate (2026) specializing in Web, API, Network, and Android application security testing alongside full-stack Web Development — mapping OWASP Top 10 &amp; MASVS attack surfaces and building AI-driven defense tools.
                     </p>
 
                     <div class="hero-cta">
@@ -131,7 +135,7 @@
                         <i class="fab fa-android" aria-hidden="true"></i> MobSF &middot; Frida
                     </div>
                     <div class="floating-badge badge-3" data-tilt data-tilt-max="12">
-                        <i class="fas fa-terminal" aria-hidden="true"></i> VAPT &amp; AI Sec
+                        <i class="fas fa-code" aria-hidden="true"></i> Web Development
                     </div>
                 </div>
             </div>
@@ -247,6 +251,9 @@
                                 <li>Use <strong>VirusTotal</strong> and <strong>AbuseIPDB</strong> to analyze files, URLs, and IP addresses for malicious indicators.</li>
                                 <li>Document vulnerabilities with severity ratings, proof of concept (PoC), and remediation steps for the development team.</li>
                             </ul>
+                            <div class="exp-tools">
+                                <span>OWASP Top 10</span><span>OWASP MASVS</span><span>MobSF</span><span>Frida</span><span>OWASP ZAP</span><span>Nuclei</span><span>VirusTotal</span><span>AbuseIPDB</span>
+                            </div>
                         </div>
                     </article>
 
@@ -266,6 +273,9 @@
                                 <li>Identified system vulnerabilities, mapped attack surfaces, and analyzed common exploit vectors using industry-standard tools.</li>
                                 <li>Documented findings, exploitation steps, and remediation strategies to reinforce system defenses.</li>
                             </ul>
+                            <div class="exp-tools">
+                                <span>Vulnerability Assessment</span><span>Ethical Hacking</span><span>Attack Surface Mapping</span>
+                            </div>
                         </div>
                     </article>
 
@@ -286,6 +296,9 @@
                                 <li>Collaborated directly with software engineering teams to understand web development lifecycles and integrate secure coding practices into active builds.</li>
                                 <li>Investigated an online recruitment scam, traced its application flow, and published a cybersecurity awareness report.</li>
                             </ul>
+                            <div class="exp-tools">
+                                <span>Nmap</span><span>Burp Suite</span><span>OWASP Top 10</span><span>Secure SDLC</span><span>Scam Investigation</span>
+                            </div>
                         </div>
                     </article>
 
@@ -304,6 +317,9 @@
                                 <li>Used AI tools to address real-world CSR challenges and built an autonomous AI agent.</li>
                                 <li>Documented AI workflows and supported model testing and performance evaluation.</li>
                             </ul>
+                            <div class="exp-tools">
+                                <span>AI Agents</span><span>Workflow Automation</span><span>Model Evaluation</span>
+                            </div>
                         </div>
                     </article>
                 </div>
@@ -319,13 +335,21 @@
                         <h2 class="section-title">Core Skills &amp; Tooling</h2>
                         <p class="section-subtitle">Offensive testing tools, mobile security instrumentation, threat intelligence, and secure development stack.</p>
                     </div>
-                    <div class="skill-filters" role="tablist" aria-label="Filter skill categories">
-                        <button type="button" class="filter-btn active" data-filter="all">All</button>
-                        <button type="button" class="filter-btn" data-filter="security">Security</button>
-                        <button type="button" class="filter-btn" data-filter="tools">Tools &amp; Mobile</button>
-                        <button type="button" class="filter-btn" data-filter="dev">Infra &amp; Code</button>
+                    <div class="skills-controls">
+                        <label class="skill-search-wrap" for="skillSearch">
+                            <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                            <input type="search" id="skillSearch" class="skill-search" placeholder="Filter skills (e.g. Frida, PHP, Burp)..." aria-label="Search skills and tools">
+                        </label>
+                        <div class="skill-filters" role="tablist" aria-label="Filter skill categories">
+                            <button type="button" class="filter-btn active" data-filter="all">All</button>
+                            <button type="button" class="filter-btn" data-filter="security">Security</button>
+                            <button type="button" class="filter-btn" data-filter="tools">Tools &amp; Mobile</button>
+                            <button type="button" class="filter-btn" data-filter="dev">Infra &amp; Code</button>
+                        </div>
                     </div>
                 </div>
+
+                <p class="skills-empty" id="skillsEmpty" hidden>No matching skill found. Try another keyword or clear the filter.</p>
 
                 <div class="skills-grid" data-aos="fade-up">
                     <div class="skill-group glass-card" data-category="security">
@@ -606,10 +630,16 @@
                                         <span>Copy</span>
                                     </button>
                                 </div>
-                                <a href="tel:+917984396243" class="contact-link">
-                                    <i class="fas fa-phone" aria-hidden="true"></i>
-                                    <span>+91 7984396243</span>
-                                </a>
+                                <div class="contact-link-row">
+                                    <a href="tel:+917984396243" class="contact-link">
+                                        <i class="fas fa-phone" aria-hidden="true"></i>
+                                        <span>+91 7984396243</span>
+                                    </a>
+                                    <button type="button" class="copy-btn" data-copy="+917984396243" aria-label="Copy phone number">
+                                        <i class="fas fa-copy" aria-hidden="true"></i>
+                                        <span>Copy</span>
+                                    </button>
+                                </div>
                                 <a href="https://linkedin.com/in/yash-thakor-689983361" target="_blank" rel="noopener noreferrer" class="contact-link">
                                     <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                                     <span>linkedin.com/in/yash-thakor-689983361</span>
@@ -619,6 +649,22 @@
                                     <span>tryhackme.com/p/thakoryash695</span>
                                 </a>
                             </div>
+
+                            <form class="quick-form" id="quickContactForm">
+                                <div class="quick-form-row">
+                                    <input type="text" id="qfName" class="qf-input" placeholder="Your Name" required aria-label="Your Name">
+                                    <select id="qfTopic" class="qf-input" aria-label="Inquiry Topic">
+                                        <option value="Security Testing / Pentest">Security Testing / Pentest</option>
+                                        <option value="Web Development Project">Web Development Project</option>
+                                        <option value="Job / Internship Opportunity">Job / Internship Opportunity</option>
+                                        <option value="Collaboration">Collaboration</option>
+                                    </select>
+                                </div>
+                                <textarea id="qfMessage" class="qf-input qf-textarea" rows="3" placeholder="Brief message..." required aria-label="Message"></textarea>
+                                <button type="submit" class="btn btn-primary qf-submit">
+                                    <i class="fas fa-paper-plane" aria-hidden="true"></i> Compose Email
+                                </button>
+                            </form>
 
                             <div class="contact-socials">
                                 <a href="https://github.com/yashIT16" target="_blank" rel="noopener noreferrer" class="social-pill" title="GitHub" aria-label="GitHub">
@@ -653,8 +699,12 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <p>&copy; 2026 <strong>Yash Hirenkumar Thakor</strong> &middot; Security Tester &middot; Surat, Gujarat</p>
+        <p>&copy; 2026 <strong>Yash Hirenkumar Thakor</strong> &middot; Security Tester &amp; Web Developer &middot; Surat, Gujarat</p>
     </footer>
+
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
 
     <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
